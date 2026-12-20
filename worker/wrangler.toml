@@ -1,0 +1,9 @@
+name = "ngwao-enquiries"
+main = "index.mjs"
+compatibility_date = "2026-12-19"
+workers_dev = true
+preview_urls = false
+
+[[send_email]]
+name = "EMAIL"
+allowed_sender_addresses = ["hello@ngwaoboswa.com"]

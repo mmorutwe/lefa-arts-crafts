@@ -1,0 +1,2 @@
+# Security
+Report suspected vulnerabilities privately to the confirmed Ngwao business contact; do not publish customer data or exploit details. Do not test production without authorization. No card details, passwords or customer accounts are collected by this static website. The enquiry basket and favourites remain in browser storage. WhatsApp and payment providers are external services. Never put credentials or payment secret keys in config.js or any public asset. Product prices and quantities are indicative and must be confirmed independently before accepting payment.

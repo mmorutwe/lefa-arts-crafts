@@ -1,0 +1,17 @@
+"""Build only public website assets, never repository or development files."""
+from pathlib import Path
+import shutil, re
+root=Path(__file__).resolve().parents[1]
+out=root/'dist'
+if out.exists(): shutil.rmtree(out)
+out.mkdir()
+files=['index.html','styles.css','app.js','config.js','woven.js','enquiry.js','_headers','robots.txt']
+for name in files: shutil.copy2(root/name,out/name)
+refs=set()
+for name in ('index.html','styles.css','app.js','woven.js'):
+    refs.update(re.findall(r'assets/[A-Za-z0-9_.\-/]+\.(?:jpg|jpeg|png|webp|svg|woff2)', (root/name).read_text(), re.I))
+for name in sorted(refs):
+    src=root/name
+    if not src.is_file(): raise SystemExit(f'Missing asset: {name}')
+    dst=out/name; dst.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(src,dst)
+print(f'Built dist/ with {len(refs)} referenced assets.')
