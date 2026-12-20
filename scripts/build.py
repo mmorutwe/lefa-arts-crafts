@@ -27,6 +27,14 @@ refs.update({
     'assets/original-IMG_0703.jpg',
 })
 
+
+# Resolve dynamically generated original photo paths.
+for photo_id in re.findall(
+    r'IMG_[0-9]+',
+    (root/'app.js').read_text()
+):
+    refs.add(f'assets/original-{photo_id}.jpg')
+
 for name in sorted(refs):
     src=root/name
     if not src.is_file(): raise SystemExit(f'Missing asset: {name}')
