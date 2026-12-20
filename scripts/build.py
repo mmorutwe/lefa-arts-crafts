@@ -10,6 +10,23 @@ for name in files: shutil.copy2(root/name,out/name)
 refs=set()
 for name in ('index.html','styles.css','app.js','woven.js'):
     refs.update(re.findall(r'assets/[A-Za-z0-9_.\-/]+\.(?:jpg|jpeg|png|webp|svg|woff2)', (root/name).read_text(), re.I))
+
+# Include original product photos referenced by filename.
+for filename in re.findall(
+    r'original-IMG_[0-9]+\.jpg',
+    (root/'app.js').read_text(),
+    re.I
+):
+    refs.add('assets/' + filename)
+
+
+# Required catalogue images generated at runtime.
+refs.update({
+    'assets/original-IMG_0700.jpg',
+    'assets/original-IMG_0701.jpg',
+    'assets/original-IMG_0703.jpg',
+})
+
 for name in sorted(refs):
     src=root/name
     if not src.is_file(): raise SystemExit(f'Missing asset: {name}')
