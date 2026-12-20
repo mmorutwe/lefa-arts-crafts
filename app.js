@@ -6,7 +6,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Tassel Necklace",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 420,
+    price: 650,
     description: "A long handwoven ostrich eggshell necklace with earthy geometric accents and rich brown tassel ends.",
     palette: "sunset",
     badge: "Featured",
@@ -20,7 +20,7 @@ const originalProducts = [
     name: "Natural Rolled Ostrich Eggshell Choker",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 420,
+    price: 650,
     description: "A close-fitting handwoven choker with softly rolled ostrich eggshell beadwork and subtle natural accents.",
     palette: "earth",
     images: ["assets/rolled-ostrich-eggshell-choker-natural.jpg"],
@@ -30,7 +30,7 @@ const originalProducts = [
     name: "Earth-Stripe Rolled Ostrich Eggshell Choker",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 420,
+    price: 650,
     description: "A rolled ostrich eggshell choker patterned with warm earthy stripes for a bold, natural finish.",
     palette: "earth",
     images: ["assets/rolled-ostrich-eggshell-choker-earth-stripe.jpg"],
@@ -40,7 +40,7 @@ const originalProducts = [
     name: "Spiral-Stripe Rolled Ostrich Eggshell Choker",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 420,
+    price: 650,
     description: "A handwoven rolled ostrich eggshell choker featuring a flowing spiral stripe pattern in natural earth tones.",
     palette: "earth",
     images: ["assets/rolled-ostrich-eggshell-choker-spiral-stripe.jpg"],
@@ -68,7 +68,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Hand Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven bracelet crafted with ostrich eggshell beads, finished with earthy brown accents and a button-and-loop closure.",
     palette: "night",
     images: ["assets/ostrich-eggshell-bracelet-worn.jpg"],
@@ -78,7 +78,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Chevron Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell bracelet with a textured chevron pattern, earthy brown details and a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -91,7 +91,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Centre-Band Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell bracelet featuring a bold earthy brown centre band and a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -104,7 +104,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Earth-Stripe Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell bracelet accented with warm brown stripes and finished with a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -117,7 +117,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Natural Weave Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A naturally elegant handwoven ostrich eggshell bracelet with an uninterrupted cream-toned weave and a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -130,7 +130,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Earth-Block Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell bracelet patterned with alternating cream and earthy brown blocks, finished with a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -143,7 +143,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Twin-Accent Bracelet",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell bracelet with two understated earthy brown accents and a button-and-loop closure.",
     palette: "earth",
     images: [
@@ -156,7 +156,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Mosaic Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A wide ostrich eggshell cuff with a softly varied mosaic of natural cream and sand tones.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-mosaic-cuff.jpg"],
@@ -166,7 +166,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Natural Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A wide handwoven ostrich eggshell cuff in clean natural tones, finished with a button-and-loop closure.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-natural-cuff.jpg"],
@@ -176,7 +176,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Classic Grid Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A structured ostrich eggshell cuff with a precise grid weave and an understated natural finish.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-classic-grid-cuff.jpg"],
@@ -186,7 +186,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Organic Weave Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell cuff celebrating subtle variations in natural bead colour and texture.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-organic-weave-cuff.jpg"],
@@ -196,7 +196,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Crossroads Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A wide ostrich eggshell cuff featuring an intersecting earthy brown geometric pattern.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-crossroads-cuff.jpg"],
@@ -206,7 +206,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Four-Block Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell cuff detailed with four evenly spaced earthy brown blocks.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-four-block-cuff.jpg"],
@@ -216,7 +216,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Earth-Bar Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A bold ostrich eggshell cuff patterned with layered earthy brown bars across a natural cream weave.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-earth-bar-cuff.jpg"],
@@ -226,7 +226,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Earth-Dash Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A streamlined ostrich eggshell cuff with a sequence of understated earthy brown dash accents.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-earth-dash-cuff.jpg"],
@@ -236,7 +236,7 @@ const originalProducts = [
     name: "Leather-Trim Ostrich Eggshell Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell cuff with geometric earth-tone accents, finished with genuine leather end straps and a button closure.",
     palette: "earth",
     images: ["assets/leather-trim-ostrich-eggshell-cuff.jpg"],
@@ -246,7 +246,7 @@ const originalProducts = [
     name: "Ostrich Eggshell Triple-Diamond Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A wide handwoven ostrich eggshell cuff featuring three warm earth-tone diamond motifs and a button-and-loop closure.",
     palette: "earth",
     images: ["assets/ostrich-eggshell-triple-diamond-cuff.jpg"],
@@ -256,7 +256,7 @@ const originalProducts = [
     name: "Leather-Trim Ostrich Eggshell Dotted Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell cuff with subtle earth-tone dot accents, genuine leather end straps and a button closure.",
     palette: "earth",
     images: ["assets/leather-trim-ostrich-eggshell-dotted-cuff.jpg"],
@@ -266,7 +266,7 @@ const originalProducts = [
     name: "Leather-Trim Ostrich Eggshell Circle-Motif Cuff",
     category: "beadwork",
     categoryLabel: "Beadwork",
-    price: 240,
+    price: 420,
     description: "A handwoven ostrich eggshell cuff with repeating earth-tone circle motifs, genuine leather end straps and a button closure.",
     palette: "earth",
     images: ["assets/leather-trim-ostrich-eggshell-circle-motif-cuff.jpg"],
@@ -322,7 +322,7 @@ const products = originalProducts.filter(p => photoMap[p.id]).map(p => ({...p,
  images: photoMap[p.id].map(n => `assets/original-${n}.jpg`)
 }));
 // Neutral product description until precise design and material details are confirmed.
-products.push({id:"original-wide-cuff", name:"Wide Beaded Cuff", category:"cuffs",categoryLabel:"Cuffs",price:240,description:"Ivory-toned disc beads with dark brown accents and a brown inner strap.",images:["assets/original-IMG_0651.jpg","assets/original-IMG_0652.jpg"]});
+products.push({id:"original-wide-cuff", name:"Wide Beaded Cuff", category:"cuffs",categoryLabel:"Cuffs",price:420,description:"Ivory-toned disc beads with dark brown accents and a brown inner strap.",images:["assets/original-IMG_0651.jpg","assets/original-IMG_0652.jpg"]});
 products.find(p=>p.id==="cuff-triple-diamond").name="Geometric Beaded Bracelet";
 Object.assign(products.find(p=>p.id==="cuff-triple-diamond"),{category:"bracelets",categoryLabel:"Bracelets",description:"Ivory and earth-tone beadwork with a geometric pattern and loop closure."});
 // Additional original-photo products; prices are provisional, not confirmed.
@@ -332,7 +332,7 @@ products.push(...[
     "name": "Double-Strand Heritage Necklace",
     "category": "necklaces",
     "categoryLabel": "Necklaces",
-    "price": 420,
+    "price": 650,
     "description": "Two strands of ivory-toned disc beads, with contrasting angular brown and cream accents along the lower strand.",
     "images": [
       "assets/ngwao-double-strand-necklace.jpg"
@@ -343,7 +343,7 @@ products.push(...[
     "name": "Earth Stripe Leather-Trim Bracelet",
     "category": "bracelets",
     "categoryLabel": "Bracelets",
-    "price": 240,
+    "price": 420,
     "description": "Ivory-toned woven beadwork with two sets of brown stripes and contrasting brown end tabs.",
     "images": [
       "assets/ngwao-leather-band-angle.jpg",
@@ -357,7 +357,7 @@ products.push(...[
     "name": "Earth Dot Beaded Bracelet",
     "category": "bracelets",
     "categoryLabel": "Bracelets",
-    "price": 240,
+    "price": 420,
     "description": "A flat ivory-toned beaded band with repeating dark brown motifs and a button-and-loop fastening.",
     "images": [
       "assets/ngwao-dot-bracelet-overhead.jpg",
@@ -370,7 +370,7 @@ products.push(...[
     "name": "Ivory & Earth Woven Beadwork",
     "category": "bracelets",
     "categoryLabel": "Bracelets",
-    "price": 240,
+    "price": 420,
     "description": "Interlocking ivory-toned beads with brown accents and a disc-button closure. Fit and dimensions to be confirmed.",
     "images": [
       "assets/ngwao-woven-spiral-detail.jpg",
@@ -383,7 +383,7 @@ products.push(...[
     "name": "Heritage Tie Cuff",
     "category": "cuffs",
     "categoryLabel": "Cuffs",
-    "price": 240,
+    "price": 420,
     "description": "A broad ivory-toned beaded piece with brown accents and a brown tie fastening. Exact dimensions to be confirmed.",
     "images": [
       "assets/ngwao-tie-cuff.jpg"
@@ -759,7 +759,7 @@ renderProducts();
 renderBasket();
 
 const dialog=document.querySelector('#productDialog');
-function openDetail(id){const p=products.find(x=>x.id===id); if(!p)return; document.querySelector('#productDetail').innerHTML=`<div class="detail-gallery"><img id="detailImage" src="${p.images[0]}" alt="${p.name}"><div class="detail-thumbs">${p.images.map((im,i)=>`<button type="button" data-photo="${i}"><img src="${im}" alt="View ${i+1}"></button>`).join('')}</div></div><div class="detail-copy"><p class="eyebrow">Ngwao collection</p><h2>${p.name}</h2><h3>${formatMoney(p.price)}</h3><p>${p.description}</p><p>Indicative price. Availability, dimensions and delivery confirmed before payment.</p><button class="button button-primary" type="button" id="detailAdd">Add to enquiry</button></div>`; dialog.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>dialog.querySelector('#detailImage').src=p.images[Number(b.dataset.photo)]);dialog.querySelector('#detailAdd').onclick=()=>{addToBasket(id);dialog.close();openBasket();};dialog.showModal();}
+function openDetail(id){const p=products.find(x=>x.id===id); if(!p)return; document.querySelector('#productDetail').innerHTML=`<div class="detail-gallery"><img id="detailImage" src="${p.images[0]}" alt="${p.name}"><div class="detail-thumbs">${p.images.map((im,i)=>`<button type="button" data-photo="${i}"><img src="${im}" alt="View ${i+1}"></button>`).join('')}</div></div><div class="detail-copy"><p class="eyebrow">Ngwao Boswa collection</p><h2>${p.name}</h2><h3>${formatMoney(p.price)}</h3><p>${p.description}</p><p>Indicative price. Availability, dimensions and delivery confirmed before payment.</p><button class="button button-primary" type="button" id="detailAdd">Add to enquiry</button></div>`; dialog.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>dialog.querySelector('#detailImage').src=p.images[Number(b.dataset.photo)]);dialog.querySelector('#detailAdd').onclick=()=>{addToBasket(id);dialog.close();openBasket();};dialog.showModal();}
 dialog.querySelector('.detail-close').onclick=()=>dialog.close();
 document.querySelectorAll('[data-collection]').forEach(a=>a.addEventListener('click',()=>{document.querySelector(`[data-filter="${a.dataset.collection}"]`).click();}));
 
