@@ -21,6 +21,7 @@ export default {
       return reply({ error: "Forbidden" }, 403);
     }
 
+    let stage = "validation";
     try {
       if (!request.headers.get("Content-Type")
           ?.includes("application/json")) {
@@ -48,6 +49,7 @@ export default {
         return reply({ error: "Invalid enquiry details" }, 400);
       }
 
+      stage = "turnstile-verification";
       const verification = await fetch(
         "https://challenges.cloudflare.com/turnstile/v0/siteverify",
         {
@@ -69,10 +71,10 @@ export default {
         }, 403);
       }
 
+      stage = "email-delivery";
       await env.EMAIL.send({
         from: "hello@ngwaoboswa.com",
-        to: env.DESTINATION_EMAIL,
-        replyTo: email,
+        to: env.DESTINATION_EMAIL.trim(),
         subject: "New Ngwao Boswa website enquiry",
         text: [
           "New customer enquiry",
@@ -87,7 +89,14 @@ export default {
       return reply({ success: true });
 
     } catch (error) {
-      console.error("Enquiry processing failed");
+      console.error("Enquiry processing failed", {
+        stage,
+        name: error?.name,
+        code: error?.code || "UNKNOWN",
+        detail: String(error?.message || "")
+          .replace(/[^\s@]+@[^\s@]+/g, "[REDACTED]")
+          .slice(0, 200)
+      });
       return reply({
         error: "Unable to submit enquiry. Please try again."
       }, 500);
